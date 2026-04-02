@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Game Scene Builder"
+  short_description: "Build focused project scenes"
+  default_prompt: "Use $godot-game-scene-builder to create or update a Godot scene in this repository with a clear single responsibility."

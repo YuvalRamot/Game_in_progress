@@ -1,0 +1,46 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/mock_board_3d.gd" id="1_gj4f1"]
+
+[sub_resource type="Environment" id="Environment_n4p0w"]
+background_mode = 1
+background_color = Color(0.0509804, 0.0627451, 0.0823529, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.231373, 0.270588, 0.333333, 1)
+ambient_light_energy = 1.1
+tonemap_mode = 2
+
+[node name="MockBoard3D" type="Node3D"]
+script = ExtResource("1_gj4f1")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_n4p0w")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.745476, -0.527808, 0.406882, 0, 0.610859, 0.791739, -0.666533, -0.590273, 0.455385, 0, 0, 0)
+light_color = Color(1, 0.945098, 0.870588, 1)
+light_energy = 2.0
+shadow_enabled = true
+
+[node name="FillLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.474856, -0.651365, -0.592839, 0, 0.673013, -0.739631, 0.880063, 0.351219, 0.319048, 0, 0, 0)
+light_color = Color(0.478431, 0.564706, 0.666667, 1)
+light_energy = 0.45
+shadow_enabled = false
+
+[node name="CameraRig" type="Node3D" parent="."]
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig"]
+projection = 1
+size = 12.0
+near = 0.1
+far = 100.0
+current = true
+
+[node name="BoardPivot" type="Node3D" parent="."]
+
+[node name="Tiles" type="Node3D" parent="BoardPivot"]
+
+[node name="Markers" type="Node3D" parent="BoardPivot"]
+
+[node name="Props" type="Node3D" parent="BoardPivot"]

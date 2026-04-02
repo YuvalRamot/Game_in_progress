@@ -1,0 +1,104 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_5p0nv"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5p0nv")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0509804, 0.0666667, 0.0941176, 1)
+
+[node name="AccentTopLeft" type="ColorRect" parent="."]
+layout_mode = 1
+offset_right = 420.0
+offset_bottom = 220.0
+color = Color(0.203922, 0.262745, 0.188235, 0.35)
+
+[node name="AccentBottomRight" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -520.0
+offset_top = -280.0
+grow_horizontal = 0
+grow_vertical = 0
+color = Color(0.447059, 0.290196, 0.180392, 0.24)
+
+[node name="MenuMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 96.0
+offset_top = 72.0
+offset_right = -96.0
+offset_bottom = -72.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MenuPanel" type="PanelContainer" parent="MenuMargin"]
+custom_minimum_size = Vector2(460, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="MenuContent" type="VBoxContainer" parent="MenuMargin/MenuPanel"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Eyebrow" type="Label" parent="MenuMargin/MenuPanel/MenuContent"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.858824, 0.737255, 0.501961, 1)
+text = "Dark Fantasy Tactical Deckbuilder"
+
+[node name="Title" type="Label" parent="MenuMargin/MenuPanel/MenuContent"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Warband Prototype"
+
+[node name="Subtitle" type="Label" parent="MenuMargin/MenuPanel/MenuContent"]
+layout_mode = 2
+text = "Start opens a mock combat layout so you can evaluate the board angle,\nshop footprint, and general scene proportions before systems exist."
+
+[node name="ButtonColumn" type="VBoxContainer" parent="MenuMargin/MenuPanel/MenuContent"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="StartButton" type="Button" parent="MenuMargin/MenuPanel/MenuContent/ButtonColumn"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "Start"
+
+[node name="OptionsButton" type="Button" parent="MenuMargin/MenuPanel/MenuContent/ButtonColumn"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "Options"
+
+[node name="QuitButton" type="Button" parent="MenuMargin/MenuPanel/MenuContent/ButtonColumn"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "Quit"
+
+[node name="Footer" type="Label" parent="MenuMargin/MenuPanel/MenuContent"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.686275, 0.705882, 0.752941, 1)
+text = "Current flow: Main Menu -> Mock Combat Layout -> Return to Menu"
+
+[node name="OptionsDialog" type="AcceptDialog" parent="."]
+title = "Options"
+dialog_text = "Options are a placeholder for now.\nThis confirms the menu flow and gives us a stub for later settings work."

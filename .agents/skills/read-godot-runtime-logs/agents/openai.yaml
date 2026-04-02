@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read Godot Logs"
+  short_description: "Inspect runtime JSONL logs"
+  default_prompt: "Use $read-godot-runtime-logs to inspect this project's Godot runtime logs before debugging a scene or startup issue."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maintain AGENTS"
+  short_description: "Keep AGENTS.md current"
+  default_prompt: "Use $maintain-agents-md to update this project's AGENTS.md after structural, architectural, or milestone changes."
